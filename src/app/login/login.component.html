@@ -1,0 +1,55 @@
+<!-- ===== HEADER ===== -->
+<div style="background:#0d47a1;color:white;padding:15px 40px;display:flex;justify-content:space-between;align-items:center">
+  <h2 style="margin:0">TechNova Solutions</h2>
+  <div>
+    <span style="margin-right:20px">Careers</span>
+    <span style="margin-right:20px">About</span>
+    <span>Contact</span>
+  </div>
+</div>
+
+<!-- ===== MAIN SECTION ===== -->
+<div style="min-height:80vh;background:#f4f6f8;display:flex;justify-content:center;align-items:center">
+
+  <div style="width:360px;padding:30px;background:white;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.1);text-align:center">
+
+    <h2 style="margin-bottom:5px">Apply for Latest Jobs</h2>
+    <p style="color:gray;margin-bottom:20px">
+      Already registered? Please login to continue
+    </p>
+
+    <form (ngSubmit)="submit()" #f="ngForm">
+
+      <input type="text"
+             placeholder="Enter username"
+             name="username"
+             [(ngModel)]="user.username"
+             required
+             style="width:100%;padding:12px;margin-bottom:12px;border-radius:6px;border:1px solid #ccc">
+
+      <input type="password"
+             placeholder="Enter password"
+             name="password"
+             [(ngModel)]="user.password"
+             required
+             style="width:100%;padding:12px;margin-bottom:15px;border-radius:6px;border:1px solid #ccc">
+
+      <button type="submit"
+              [disabled]="f.invalid"
+              style="width:100%;padding:12px;background:#1976d2;color:white;
+                     border:none;border-radius:6px;font-size:15px;font-weight:bold;cursor:pointer">
+        Login to Apply
+      </button>
+    </form>
+
+    <p style="color:red;margin-top:12px">{{message}}</p>
+  </div>
+
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div style="background:#0d47a1;color:white;text-align:center;padding:15px">
+  <p style="margin:0;font-size:14px">
+    © 2026 TechNova Solutions Pvt. Ltd. | Careers Portal
+  </p>
+</div>
